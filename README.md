@@ -51,23 +51,23 @@ Investors and analysts evaluating a steel manufacturer face several questions:
 
 ## 4. Model Architecture
 
-| # | Sheet | Purpose | Status |
-|---|---|---|---|
-| 1 | One Page Company Profile | Key financials, ratios, shareholding, capital structure, business overview | ☐ |
-| 2 | Historical Financial Statements | 10-year P&L, balance sheet and cash flow | ☐ |
-| 3 | Common Size Statements | Each line as a percentage of sales and total assets | ☐ |
-| 4 | Ratio Analysis | Growth, profitability, returns, efficiency, leverage | ☐ |
-| 5 | Forecasting | FY27 to FY31 sales, EBITDA and EPS | ☐ |
-| 6 | WACC | Cost of equity, cost of debt, capital structure | ☐ |
-| 7 | Beta Regression | 5-year monthly returns against Nifty 50 | ☐ |
-| 8 | Intrinsic Growth | Reinvestment rate and ROIC | ☐ |
-| 9 | DCF Valuation | FCFF, terminal value, value per share, sensitivity | ☐ |
-| 10 | Relative Valuation | EV/Sales, EV/EBITDA and P/E of peers | ☐ |
-| 11 | Football Field | Valuation ranges on one chart | ☐ |
-| 12 | VaR (Historical) | Percentile-based Value at Risk | ☐ |
-| 13 | VaR (Monte Carlo) | Simulated return distribution | ☐ |
-| 14 | DuPont Analysis | ROE and ROA decomposition | ☐ |
-| 15 | Altman Z-Score | Financial distress indicator | ☐ |
+| # | Sheet | Purpose | 
+|---|---|---|
+| 1 | One Page Company Profile | Key financials, ratios, shareholding, capital structure, business overview | 
+| 2 | Historical Financial Statements | 10-year P&L, balance sheet and cash flow |
+| 3 | Common Size Statements | Each line as a percentage of sales and total assets | 
+| 4 | Ratio Analysis | Growth, profitability, returns, efficiency, leverage |
+| 5 | Forecasting | FY27 to FY31 sales, EBITDA and EPS |
+| 6 | WACC | Cost of equity, cost of debt, capital structure |
+| 7 | Beta Regression | 5-year monthly returns against Nifty 50 |
+| 8 | Intrinsic Growth | Reinvestment rate and ROIC |
+| 9 | DCF Valuation | FCFF, terminal value, value per share, sensitivity |
+| 10 | Relative Valuation | EV/Sales, EV/EBITDA and P/E of peers |
+| 11 | Football Field | Valuation ranges on one chart |
+| 12 | VaR (Historical) | Percentile-based Value at Risk |
+| 13 | VaR (Monte Carlo) | Simulated return distribution |
+| 14 | DuPont Analysis | ROE and ROA decomposition |
+| 15 | Altman Z-Score | Financial distress indicator |
 
 ---
 
