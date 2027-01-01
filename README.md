@@ -6,7 +6,7 @@ An end-to-end equity valuation project using Excel and financial modelling techn
 ![Valuation](https://img.shields.io/badge/Valuation-DCF%20%7C%20Comps-1f6feb)
 ![Risk](https://img.shields.io/badge/Risk-VaR%20%7C%20Monte%20Carlo-8957e5)
 ![Finance](https://img.shields.io/badge/Finance-Equity%20Research-0a7ea4)
-![Status](https://img.shields.io/badge/Status-In%20Progress-orange)
+![Status](https://img.shields.io/badge/Status-Completed-orange)
 ![Project](https://img.shields.io/badge/Project-Academic%20%7C%20Portfolio-4c1)
 
 ---
@@ -167,10 +167,10 @@ Tata-Steel-Valuation-Model/
 
 ## 11. Roadmap
 
-- [ ] Complete all 15 sheets
-- [ ] Add bear, base and bull scenarios
-- [ ] Add an LBO analysis
-- [ ] Publish the PDF report
+- [✓] Complete all 15 sheets
+- [✓] Add bear, base and bull scenarios
+- [✓] Add an LBO analysis
+- [✓] Publish the PDF report
 
 ---
 
